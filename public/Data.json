@@ -1,0 +1,103 @@
+
+[
+  {
+    "id": 301,
+    "title": "Login Issue",
+    "description": "User cannot log into the system with valid credentials.",
+    "customer": "Rahim",
+    "priority": "High",
+    "status": "Open",
+    "zone": "Customer-Support-Zone",
+    "createdAt": "2025-09-27T09:00:00Z"
+  },
+  {
+    "id": 302,
+    "title": "Payment Failed",
+    "description": "Customer reported failed transaction during checkout.",
+    "customer": "Karim",
+    "priority": "Medium",
+    "status": "In Progress",
+    "zone": "Customer-Support-Zone",
+    "createdAt": "2025-09-26T14:30:00Z"
+  },
+  {
+    "id": 303,
+    "title": "Bug in Dashboard",
+    "description": "Dashboard shows incorrect data after refresh.",
+    "customer": "Sultana",
+    "priority": "Low",
+    "status": "Resolved",
+    "zone": "Customer-Support-Zone",
+    "createdAt": "2025-09-25T08:15:00Z"
+  },
+  {
+    "id": 304,
+    "title": "Email Not Sent",
+    "description": "Automated emails are not being delivered to users.",
+    "customer": "Hasan",
+    "priority": "High",
+    "status": "Open",
+    "zone": "Customer-Support-Zone",
+    "createdAt": "2025-09-24T16:45:00Z"
+  },
+  {
+    "id": 305,
+    "title": "Profile Update Error",
+    "description": "Customer cannot update profile details.",
+    "customer": "Nusrat",
+    "priority": "Medium",
+    "status": "Closed",
+    "zone": "Customer-Support-Zone",
+    "createdAt": "2025-09-23T11:10:00Z"
+  },
+  {
+    "id": 306,
+    "title": "Search Not Working",
+    "description": "Search bar returns no results for valid queries.",
+    "customer": "Imran",
+    "priority": "High",
+    "status": "In Progress",
+    "zone": "Customer-Support-Zone",
+    "createdAt": "2025-09-22T10:20:00Z"
+  },
+  {
+    "id": 307,
+    "title": "Slow Loading",
+    "description": "Homepage takes more than 10 seconds to load.",
+    "customer": "Farzana",
+    "priority": "Medium",
+    "status": "Open",
+    "zone": "Customer-Support-Zone",
+    "createdAt": "2025-09-21T15:40:00Z"
+  },
+  {
+    "id": 308,
+    "title": "Mobile App Crash",
+    "description": "App crashes immediately after opening on Android.",
+    "customer": "Tanvir",
+    "priority": "High",
+    "status": "Resolved",
+    "zone": "Customer-Support-Zone",
+    "createdAt": "2025-09-20T18:25:00Z"
+  },
+  {
+    "id": 309,
+    "title": "Notification Delay",
+    "description": "Push notifications are delayed by several hours.",
+    "customer": "Rafi",
+    "priority": "Low",
+    "status": "Closed",
+    "zone": "Customer-Support-Zone",
+    "createdAt": "2025-09-19T12:55:00Z"
+  },
+  {
+    "id": 310,
+    "title": "Report Generation Failed",
+    "description": "Monthly report is not generating correctly.",
+    "customer": "Mitu",
+    "priority": "High",
+    "status": "In Progress",
+    "zone": "Customer-Support-Zone",
+    "createdAt": "2025-09-18T09:35:00Z"
+  }
+]
